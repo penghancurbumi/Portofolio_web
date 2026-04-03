@@ -1,0 +1,42 @@
+{
+    "en":[
+        {
+            "id": 1,
+            "title": "Trend Analysis of Accident Factors in Autopilot Cars Using Natural Language Processing",
+            "description": "A data analysis project aimed at identifying trends and contributing factors of accidents involving autopilot cars using Natural Language Processing techniques on accident data from multiple countries.",
+            "imageUrl":"/project/uangku.png"
+        },
+        {
+            "id": 2,
+            "title": "Trend Analysis of Accident Factors in Autopilot Cars Using Natural Language Processing",
+            "description": "A data analysis project aimed at identifying trends and contributing factors of accidents involving autopilot cars using Natural Language Processing techniques on accident data from multiple countries.",
+            "imageUrl":"/project/uangku.png"
+        },
+        {
+            "id": 3,
+            "title": "Trend Analysis of Accident Factors in Autopilot Cars Using Natural Language Processing",
+            "description": "A data analysis project aimed at identifying trends and contributing factors of accidents involving autopilot cars using Natural Language Processing techniques on accident data from multiple countries.",
+            "imageUrl":"/project/uangku.png"
+        }
+    ],
+    "id":[
+        {
+            "id":1,
+            "title":"Analisis Tren Faktor Kecelakaan pada Mobil AutoPilot Menggunakan Natural Language Processing",
+            "description":"Proyek analisis data untuk mengidentifikasi tren dan faktor penyebab kecelakaan pada mobil autopilot menggunakan teknik Natural Language Processing dari data kecelakaan di berbagai negara",
+            "imageUrl":"/project/uangku.png"
+        },
+        {
+            "id":2,
+            "title":"Analisis Tren Faktor Kecelakaan pada Mobil AutoPilot Menggunakan Natural Language Processing",
+            "description":"Proyek analisis data untuk mengidentifikasi tren dan faktor penyebab kecelakaan pada mobil autopilot menggunakan teknik Natural Language Processing dari data kecelakaan di berbagai negara",
+            "imageUrl":"/project/uangku.png"
+        },
+        {
+            "id":3,
+            "title":"Analisis Tren Faktor Kecelakaan pada Mobil AutoPilot Menggunakan Natural Language Processing",
+            "description":"Proyek analisis data untuk mengidentifikasi tren dan faktor penyebab kecelakaan pada mobil autopilot menggunakan teknik Natural Language Processing dari data kecelakaan di berbagai negara",
+            "imageUrl":"/project/uangku.png"
+        }
+    ]
+}

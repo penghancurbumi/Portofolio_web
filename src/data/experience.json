@@ -1,0 +1,135 @@
+{
+    "en":[
+        {
+            "title":"Content Media and Publications",
+            "company":"Informatics Engineering Student Association",
+            "periode":"Sep 2025 - Present",
+            "descripstion":[
+                "Managing the creation of visual content and information for the social media needs of the Information Technology Student Association",
+                "Publishing regularly on various platforms to increase the reach of information to Information Technology students",
+                "Coordinating with other divisions to ensure that every activity, announcement, and program is communicated clearly and in a timely manner"
+            ]
+        },
+        {
+            "title":"Infokom",
+            "company":"Nusa Putra Nature Lovers Activity Unit",
+            "periode":"Sep 2025 - Present",
+            "descripstion":[
+                "Designing and publishing content for all NUSAPALA social media platforms",
+                "Managing social media accounts, from scheduling posts to monitoring interactions",
+                "Collaborating with other divisions in creating informative and engaging publication materials to enhance the organization's image"
+            ]
+        },
+        {
+            "title":"Visual and Design Subdivision",
+            "company":"Informatics Engineering Student Association",
+            "periode":"Sep 2024 - Sep 2025",
+            "descripstion":[
+                "Membuat desain konten untuk media sosial Himpunan Mahasiswa Teknik Informatika Mendesain ",
+                "materi publikasi untuk berbagai acara himpunan",
+                "Mengembangkan konsep visual yang konsisten dengan identitas branding organisasi"
+            ]
+        },
+        {
+            "title":"Executive Chair of the Work Program (COMTECH 2025)",
+            "company":"Informatics Engineering Student Association",
+            "periode":"Jun 2025 - Jul 2025",
+            "descripstion":[
+                "Menjadi Ketua Pelaksana program kerja",
+                "Mengadakan lomba pembuatan perancangan sistem sebagai agenda utama",
+                "Mengelola konsep, alur lomba, dan koordinasi panitia untuk kelancaran acara"
+            ]
+        }
+    ],
+    "id":[
+         {
+            "title":"Media Konten dan Publikasi",
+            "company":"Himpunan Mahasiswa Teknik Informatika",
+            "periode":"Sep 2025 - Present",
+            "descripstion":[
+                "Mengelola pembuatan konten visual dan informasi untuk kebutuhan media sosial Himpunan Mahasiswa Teknik Informatika",
+                "Melakukan publikasi rutin di berbagai platform untuk meningkatkan jangkauan informasi kepada mahasiswa Teknik Informatika",
+                "Berkoordinasi dengan divisi lain untuk memastikan setiap kegiatan, pengumuman, dan program tersampaikan dengan jelas dan tepat waktu"
+            ]
+        },
+        {
+            "title":"Infokom",
+            "company":"Unit Kegiatan Nusa Putra Pecinta Alam",
+            "periode":"Sep 2025 - Present",
+            "descripstion":[
+                "Mendesain dan mempublikasikan konten untuk seluruh media sosial NUSAPALA",
+                "Mengelola akun media sosial, mulai dari penjadwalan posting hingga pemantauan interaksi",
+                "Bekerja sama dengan divisi lain dalam membuat materi publikasi yang informatif dan menarik untuk meningkatkan citra organisasi"
+            ]
+        },
+        {
+            "title":"Sub Divisi Visual dan Desain",
+            "company":"Himpunan Mahasiswa Teknik Informatika",
+            "periode":"Sep 2024 - Sep 2025",
+            "descripstion":[
+                "Membuat desain konten untuk media sosial Himpunan Mahasiswa Teknik Informatika Mendesain ",
+                "materi publikasi untuk berbagai acara himpunan",
+                "Mengembangkan konsep visual yang konsisten dengan identitas branding organisasi"
+            ]
+        },
+        {
+            "title":"Ketua Pelaksana Program Kerja (COMTECH 2025)",
+            "company":"Himpunan Mahasiswa Teknik Informatika",
+            "periode":"Jun 2025 - Jul 2025",
+            "descripstion":[
+               "Menjadi Ketua Pelaksana program kerja",
+               "Mengadakan lomba pembuatan perancangan sistem sebagai agenda utama",
+               "Mengelola konsep, alur lomba, dan koordinasi panitia untuk kelancaran acara"
+            ]
+        },
+        {
+            "title":"Anggota Divisi Mindset Kameramen",
+            "company":"Unit Kegiatan Mahasiswa Khusus Jurnalis Nuansa",
+            "periode":"Feb 2025 - Sep 2025",
+            "descripstion":[
+                "Bertugas sebagai kameramen dalam produksi berbagai konten video untuk media sosial UKMK Jurnalis Nuansa",
+                "Berkolaborasi dengan tim dalam merancang konsep visual dan memastikan kualitas footage sesuai standar publikasi."
+            ]
+        },
+        {
+            "title":"Divisi Logistik",
+            "company":"Panitia Musyawarah Besar HMTI",
+            "periode":"Jul 2024 - Sep 2024",
+            "descripstion":[
+                "menyediakan segala kebutuhan yang di perlukan",
+                "mengelola dan memastikan ketersediaan perlengkapan acara sebelum dan selama kegiatan berlangsung",
+                "berkoordinasi dengan divisi lain terkait kebutuhan alat dan perlengkapan yang di pendukung kegiatan"
+            ]
+        },
+        {
+            "title": "Divisi Mentor",
+            "company": "MABIM Nusa Putra 2024",
+            "periode": "Agu 2024 - Sep 2024",
+            "descripstion": [
+                "Membimbing dan mendampingi mahasiswa baru selama rangkaian kegiatan berlangsung",
+                "Memberikan arahan terkait adaptasi akademik dan lingkungan kampus",
+                "Membangun komunikasi yang aktif dan suportif antara peserta dan panitia"
+            ]
+        },
+        {
+            "title": "Divisi Mentor",
+            "company": "Hari Keakraban Himpunan Mahasiswa Teknik Informatika 2024",
+            "periode": "Okt 2024 - Jan 2025",
+            "descripstion": [
+                "Mengkoordinasikan kelompok peserta dalam kegiatan kebersamaan dan penguatan solidaritas",
+                "Menanamkan nilai kerja sama, kekeluargaan, dan tanggung jawab",
+                "Menjadi fasilitator diskusi serta penghubung antara peserta dan panitia inti"
+            ]
+        },
+        {
+            "title": "Divisi Mentor",
+            "company": "Latihan Dasar Kepemimpinan Mahasiswa (LDKM) 2024",
+            "periode": "Mar 2025 - Jul 2025",
+            "descripstion": [
+                "Membimbing peserta dalam pengembangan soft skill dan kepemimpinan",
+                "Memberikan materi serta studi kasus terkait manajemen organisasi dan problem solving",
+                "Melakukan evaluasi perkembangan peserta selama program berlangsung"
+            ]
+        }
+    ]
+}

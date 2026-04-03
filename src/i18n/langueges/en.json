@@ -1,0 +1,33 @@
+{
+    "greeting":"Halo, my name is",
+    "title":"UI/UX Designer & Web Developer",
+    "subtitle":"I design and build modern, user-focused digital solutions.",
+
+    "about":{
+        "title":"About",
+        "paragraph1":"I am a Computer Science student specializing in Software Engineering with an interest in website development and UI/UX design. This interest stems from my curiosity about how systems and applications can help solve problems effectively, which then led me to delve deeper into software design and development, particularly web-based applications",
+        "paragraph2":"I enjoy the process of transforming complex problems into simple, intuitive, and easy-to-use digital solutions. I strive to balance technical aspects such as clean and structured code writing with design aspects to create a good user experience. Currently, I am actively working on various web-based projects to continue honing my skills in system development and keeping up with technological developments."
+    },
+    "skill":{
+        "title":"Skill & Techologies"
+    },
+    "experience":{
+        "title":"Experience"
+    },
+    "project":{
+        "title":"Project"
+    },
+    "blog":{
+        "title":"Blog"
+    },
+    "contact":{
+        "heading":"Get in Touch",
+        "email":"m.alfakhreza@gmail.com",
+        "phone":"(+62)-878-1600-1844",
+        "sendEmail":"Send Email"
+    },
+    "cv":{
+        "downloading":"Downloading.."
+    }
+
+}

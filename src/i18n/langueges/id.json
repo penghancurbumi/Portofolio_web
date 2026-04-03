@@ -1,0 +1,36 @@
+{
+    "greeting":"Halo, nama saya",
+    "title": "UI/UX Designer & Web Developer",
+    "subtitle":"Saya merancang dan mengembangkan solusi digital modern yang berfokus pada pengguna.",
+
+    "about":{
+        "title":"About",
+        "paragraph1":"Saya adalah mahasiswa Teknik Informatika yang menekuni bidang Software Engineering dengan ketertarikan pada pengembangan website dan desain UI/UX. Ketertarikan tersebut berawal dari rasa ingin tahu tentang bagaimana sistem dan aplikasi dapat membantu menyelesaikan permasalahan secara efektif, yang kemudian mendorong saya untuk mendalami perancangan dan pengembangan perangkat lunak, khususnya aplikasi berbasis web.",
+        "paragraph2":"Saya menikmati proses mengubah permasalahan yang kompleks menjadi solusi digital yang sederhana, intuitif, dan mudah digunakan. Saya berusaha menyeimbangkan aspek teknis seperti penulisan kode yang bersih dan terstruktur dengan aspek desain agar menghasilkan pengalaman pengguna yang baik. Saat ini, saya aktif mengerjakan berbagai proyek berbasis web untuk terus mengasah kemampuan dalam pengembangan sistem dan mengikuti perkembangan teknologi."
+    },
+    "skill":{
+        "title":"Skill & Techologies"
+    },
+    "experience":{
+        "title":"Experience",
+        "viewMore":"Lihat semua",
+        "showLess":"Lihat Sedikit"
+    },
+    "project":{
+        "title":"Project"
+    },
+    "blog":{
+        "title":"Blog",
+        "readMore":"Read More"
+    },
+    "contact":{
+        "heading":"Get in Touch",
+        "email":"m.alfakhreza@gmail.com",
+        "phone":"(+62)-878-1600-1844",
+        "sendEmail":"Send Email"
+    },
+      "cv":{
+        "downloading":"Downloading.."
+    }
+
+}

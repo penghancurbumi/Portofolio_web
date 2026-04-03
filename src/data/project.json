@@ -1,0 +1,166 @@
+{
+    "en":[
+        {
+            "id":1,
+            "title":"Portofolio Website",
+            "description":"A personal website to showcase your work, experience, and skills in an attractive and professional manner",
+            "imageUrl":"/project/portofolio.png",
+            "githubUrl":"https://github.com/penghancurbumi/simple-crud",
+            "technologies":[
+                "devicon:next.js",
+                "devicon:tailwindcss",
+                "devicon:react",
+                "skill-icons:vercel-dark",
+                "devicon:typescript"
+            ],
+            "displayedTechnologies":[
+                "Next.js",
+                "Tailwind Css",
+                "React",
+                "Vercel",
+                "TypeScript"
+            ]
+        },
+         {
+        "id": 2,
+        "title": "UangKu App",
+        "description": "A personal finance application that helps users track income, expenses, and monitor their balance easily.",
+        "imageUrl": "/project/uangku.png",
+        "githubUrl": "https://github.com/penghancurbumi/simple-crud",
+        "technologies": [
+            "devicon:supabase",
+            "devicon:react",
+            "devicon:typescript",
+            "devicon:expo"
+        ],
+        "displayedTechnologies": [
+            "Supabase",
+            "React Native",
+            "TypeScript",
+            "Expo"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "TaskPlan",
+        "description": "A task management website that helps users create, organize, and track work progress in a more structured way.",
+        "imageUrl": "/project/portofolio.png",
+        "githubUrl": "https://github.com/penghancurbumi/simple-crud",
+        "technologies": [
+            "devicon:tailwindcss",
+            "devicon:react",
+            "devicon:nodejs",
+            "devicon:mongodb"
+        ],
+        "displayedTechnologies": [
+            "React",
+            "Tailwind CSS",
+            "Node.js",
+            "MongoDB"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Zae Store",
+        "description": "A top-up website that allows users to quickly and conveniently purchase game credits, mobile credits, and digital vouchers.",
+        "imageUrl": "/project/portofolio.png",
+        "githubUrl": "https://github.com/penghancurbumi/simple-crud",
+        "technologies": [
+            "devicon:nextjs",
+            "devicon:tailwindcss",
+            "devicon:react",
+            "devicon:mongodb",
+            "devicon:nodejs"
+        ],
+        "displayedTechnologies": [
+            "Next.js",
+            "Tailwind CSS",
+            "React",
+            "MongoDB",
+            "Node.js"
+        ]
+    }
+    ],
+    "id":[
+        {
+            "id":1,
+            "title":"Portofolio Website",
+            "description":"Website personal untuk menampilkan karya, pengalaman, dan skill secara menarik dan profesional.",
+            "imageUrl":"/project/portofolio.png",
+            "githubUrl":"https://github.com/penghancurbumi/simple-crud",
+            "technologies":[
+                "devicon:nextjs",
+                "devicon:tailwindcss",
+                "devicon:react",
+                "skill-icons:vercel-dark",
+                "devicon:typescript"
+            ],
+            "displayedTechnologies":[
+                "Next.js",
+                "Tailwind Css",
+                "React",
+                "Vercel",
+                "TypeScript"
+            ]
+        },
+        {
+            "id":2,
+            "title":"UangKu App",
+            "description":"aplikasi keuangan pribadi yang membantu pengguna mencatat pemasukan, pengeluaran, dan memantau saldo dengan mudah",
+            "imageUrl":"/project/uangku.png",
+            "githubUrl":"https://github.com/penghancurbumi/simple-crud",
+            "technologies":[
+                "devicon:supabase",
+                "devicon:react",
+                "devicon:typescript",
+                "devicon:expo"
+            ],
+            "displayedTechnologies":[
+                "Supabase",
+                "React Native",
+                "TypeScript",
+                "Expo"
+            ]
+        },
+         {
+            "id":3,
+            "title":"TaskPlan",
+            "description":"website manajemen tugas yang membantu pengguna membuat, mengatur, dan memantau progres pekerjaan dengan lebih terstruktur",
+            "imageUrl":"/project/portofolio.png",
+            "githubUrl":"https://github.com/penghancurbumi/simple-crud",
+            "technologies":[
+                "devicon:tailwindcss",
+                "devicon:react",
+                "devicon:nodejs",
+                "devicon:mongodb"
+            ],
+            "displayedTechnologies":[
+                "React",
+                "Tailwind Css",
+                "Node Js",
+                "MongoDB"
+            ]
+        },
+         {
+            "id":4,
+            "title":"Zae Store",
+            "description":"website top up yang memudahkan pengguna melakukan pembelian game, pulsa, dan voucher digital secara cepat dan praktis.",
+            "imageUrl":"/project/portofolio.png",
+            "githubUrl":"https://github.com/penghancurbumi/simple-crud",
+            "technologies":[
+                "devicon:nextjs",
+                "devicon:tailwindcss",
+                "devicon:react",
+                "devicon:mongodb",
+                "devicon:nodejs"
+            ],
+            "displayedTechnologies":[
+                "Next.js",
+                "Tailwind Css",
+                "React",
+                "MongoDB",
+                "Node Js"
+            ]
+        }
+    ]
+}
